@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CareerPulse – Placement Progress & Analytics Dashboard</title>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h2>CareerPulse</h2>
+        </div>
+        <nav>
+            <ul>
+                <li class="active">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </li>
+                <li>
+                    <i class="fa-solid fa-code"></i>
+                    DSA Tracker
+                </li>
+                <li>
+                    <i class="fa-solid fa-calculator"></i>
+                    Aptitude
+                </li>
+                <li>
+                    <i class="fa-solid fa-building"></i>
+                    Companies
+                </li>
+                <li>
+                    <i class="fa-solid fa-user-tie"></i>
+                    Mock Interview
+                </li>
+                <li>
+                    <i class="fa-solid fa-file-lines"></i>
+                    Resume Analyzer
+                </li>
+            </ul>
+        </nav>
+    </aside>
+    <main class="main-content">
+        <!-- Header -->
+        <header class="topbar">
+            <h1>Welcome Back 👋</h1>
+            <p>
+                Your journey towards becoming interview ready starts today.
+            </p>
+        </header>
+            <section class="profile-card">
+            <div class="avatar">
+                BR
+            </div>
+            <div class="profile-info">
+                <h2>Bhumika Rao</h2>
+                <p>
+                    Final Year B.Tech CSE Student
+                </p>
+            </div>
+        </section>
+        <section class="stats-container">
+            <div class="card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Task Completed</h3>
+                <h2 id="dsaCount">0</h2>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-bullseye"></i>
+                <h3>Today's Goal</h3>
+                <h2>3 Questions</h2>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-fire"></i>
+                <h3>Current Streak</h3>
+                <h2 id="streakCount">0 Days</h2>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>Readiness</h3>
+                <h2 id="readiness">0%</h2>
+            </div>
+        </section>
+        <section class="planner">
+            <h2>
+                <i class="fa-solid fa-calendar-days"></i>
+                Daily Study Planner
+            </h2>
+            <div class="planner-box">
+                <input 
+                type="text"
+                id="taskInput"
+                placeholder="Enter your study task">
+                <button id="addTaskBtn">
+                    Add Task
+                </button>
+            </div>
+            <ul id="taskList">
+            </ul>
+        </section>
+        <section class="progress-section">
+            <h2>
+                <i class="fa-solid fa-chart-pie"></i>
+                Placement Progress
+            </h2>
+            <div class="progress-bar">
+                <div 
+                class="progress-fill"
+                id="progressFill">
+                0%
+                </div>
+            </div>
+        </section>
+        <section class="motivation">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>
+                Success is the sum of small efforts repeated every day.
+            </p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
